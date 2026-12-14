@@ -1,0 +1,5 @@
+1. Extract this ZIP.
+2. Open either project folder in VS Code / IntelliJ.
+3. Follow that folder's README.md.
+4. Start each app separately; both use port 8000 by default, so stop one before starting the other or change the port.
+5. Open http://127.0.0.1:8000. API documentation is at /docs.
